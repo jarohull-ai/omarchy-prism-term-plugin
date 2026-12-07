@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "jarohull.prism-term",
+  "name": "PRISM Terminal",
+  "version": "1.0.0",
+  "author": "jarohull-ai",
+  "license": "MIT",
+  "description": "Omarchy bar widget and control panel for PRISM Terminal — track and focus live 3D Vulkan windows, launch presets, switch glass themes, and configure default 3D views.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "PRISM Terminal",
+    "description": "Live window tracker, quick launcher, glass theme switcher, and default view selector for PRISM Terminal.",
+    "category": "Developer Tools",
+    "aliases": [
+      "prism",
+      "prism-term",
+      "terminal",
+      "3d-terminal"
+    ],
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "showCount": true,
+      "showThemeChip": false,
+      "workDir": "~/Work"
+    },
+    "schema": [
+      {
+        "key": "showCount",
+        "type": "boolean",
+        "label": "Show running window count",
+        "defaultValue": true,
+        "description": "Display the number of open PRISM Terminal windows beside the bar icon."
+      },
+      {
+        "key": "showThemeChip",
+        "type": "boolean",
+        "label": "Show active theme on bar",
+        "defaultValue": false,
+        "description": "Display the active PRISM glass theme slug on the bar."
+      },
+      {
+        "key": "workDir",
+        "type": "path",
+        "label": "Project directory",
+        "defaultValue": "~/Work",
+        "description": "Working directory used by the 'Open in Work' launcher action."
+      }
+    ]
+  }
+}

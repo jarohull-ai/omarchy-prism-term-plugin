@@ -1,0 +1,53 @@
+{
+  "panel.title": "PRISM Terminal",
+  "panel.meta.running": {
+    "one": "%1 window · %2",
+    "other": "%1 windows · %2"
+  },
+  "panel.meta.idle": "Idle · %1",
+  "panel.newWindow": "New Window",
+  "panel.newWindowHint": "Launch a fresh 3D PRISM Terminal window",
+
+  "section.launch": "Quick Launch",
+  "section.windows": "Active Windows",
+  "section.view": "Default 3D View",
+  "section.themes": "Glass Themes",
+  "section.profile": "Config Snapshot",
+
+  "launch.default": "3D Orbit",
+  "launch.single": "Single Panel",
+  "launch.work": "Open Work",
+
+  "windows.empty": "No PRISM Terminal windows running.",
+  "windows.workspace": "WS %1",
+  "windows.active": "active",
+  "windows.focusHint": "Focus this window",
+
+  "view.Orbit3D": "Orbit 3D",
+  "view.Flip3D": "Flip 3D",
+  "view.Grid": "Grid",
+  "view.Focus": "Focus",
+
+  "themes.builtin": "preset",
+  "themes.custom": "custom",
+  "themes.launch": "Launch",
+  "themes.active": "default",
+  "themes.setDefault": "Use",
+
+  "profile.panels": "Startup panels",
+  "profile.glass": "Glass %1% · Opacity %2% · %3 pt",
+
+  "tooltip.running": "PRISM Terminal · %1 active · %2 · %3",
+  "tooltip.idle": "PRISM Terminal · %1 · %2 (click to open)",
+
+  "notice.launched": "Launching PRISM Terminal…",
+  "notice.launchedTheme": "Launching PRISM Terminal (%1)…",
+  "notice.themeSaved": "Default theme saved: %1",
+  "notice.viewSaved": "Default view saved: %1",
+  "notice.panelsSaved": {
+    "one": "Startup panels set to %1",
+    "other": "Startup panels set to %1"
+  },
+  "notice.focused": "Focused PRISM Terminal window.",
+  "notice.launchFailed": "Could not launch prism-term (check PATH)."
+}

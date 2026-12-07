@@ -1,0 +1,57 @@
+{
+  "panel.title": "PRISM Terminal",
+  "panel.meta.running": {
+    "one": "%1 okno · %2",
+    "few": "%1 okna · %2",
+    "many": "%1 okien · %2",
+    "other": "%1 okien · %2"
+  },
+  "panel.meta.idle": "Bezczynny · %1",
+  "panel.newWindow": "Nowe okno",
+  "panel.newWindowHint": "Uruchom nowe okno 3D PRISM Terminal",
+
+  "section.launch": "Szybkie uruchamianie",
+  "section.windows": "Aktywne okna",
+  "section.view": "Domyślny widok 3D",
+  "section.themes": "Motywy szkła",
+  "section.profile": "Podgląd konfiguracji",
+
+  "launch.default": "Nowe 3D",
+  "launch.single": "1 panel",
+  "launch.work": "Katalog Work",
+
+  "windows.empty": "Brak uruchomionych okien PRISM Terminal.",
+  "windows.workspace": "Pulpit %1",
+  "windows.active": "aktywne",
+  "windows.focusHint": "Przejdź do tego okna",
+
+  "view.Orbit3D": "Orbit 3D",
+  "view.Flip3D": "Flip 3D",
+  "view.Grid": "Siatka",
+  "view.Focus": "Fokus",
+
+  "themes.builtin": "wbudowany",
+  "themes.custom": "własny",
+  "themes.launch": "Otwórz",
+  "themes.active": "domyślny",
+  "themes.setDefault": "Ustaw",
+
+  "profile.panels": "Panele startowe",
+  "profile.glass": "Szkło %1% · Krycie %2% · %3 pt",
+
+  "tooltip.running": "PRISM Terminal · %1 akt. · %2 · %3",
+  "tooltip.idle": "PRISM Terminal · %1 · %2 (kliknij, aby otworzyć)",
+
+  "notice.launched": "Uruchamianie PRISM Terminal…",
+  "notice.launchedTheme": "Uruchamianie PRISM Terminal (%1)…",
+  "notice.themeSaved": "Zapisano domyślny motyw: %1",
+  "notice.viewSaved": "Zapisano domyślny widok: %1",
+  "notice.panelsSaved": {
+    "one": "Ustawiono %1 panel startowy",
+    "few": "Ustawiono %1 panele startowe",
+    "many": "Ustawiono %1 paneli startowych",
+    "other": "Ustawiono %1 paneli startowych"
+  },
+  "notice.focused": "Przełączono na okno PRISM Terminal.",
+  "notice.launchFailed": "Nie udało się uruchomić prism-term (sprawdź PATH)."
+}
